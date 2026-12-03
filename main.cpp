@@ -32,20 +32,35 @@ void binomial_small() {
     (void)result;
 }
 
+void fibonacci_step() {
+    int f0 = 0, f1 = 1;
+    for (int i = 0; i < 10; ++i) {
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)f1;
+}
+
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
 extern "C" int misty_ripple();
-extern "C" void mellow_ripple();
-extern "C" void cobalt_marble();
-extern "C" void noble_vale();
-extern "C" void ivory_orbit();
+extern "C" void subtle_quartz();
+extern "C" void misty_thorn();
 
 int main() {
     sum_odds();
     char_frequency();
     integer_power();
     binomial_small();
-    mellow_ripple();
-    cobalt_marble();
-    noble_vale();
-    ivory_orbit();
+    fibonacci_step();
+    merge_text();
+    subtle_quartz();
+    misty_thorn();
     return misty_ripple();
 }
